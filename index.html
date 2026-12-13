@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language Leaf: vocabulary flashcards</title>
+<meta name="description" content="Language Leaf is a simple flashcard app for learning vocabulary in a new language, made with teachers and students in mind. Coming soon to iPhone and Android.">
+<meta property="og:title" content="Language Leaf">
+<meta property="og:description" content="Vocabulary flashcards that come back at the right time. Coming soon to iPhone and Android.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Cpath d='M16 46C16 28 28 16 48 16c0 20-12 32-30 32' fill='%233E8E50'/%3E%3Cpath d='M18 46L40 24' stroke='%23111' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ground:#111111; --card:#1a1b1a; --line:#262626;
+    --text:#f2f2f2; --muted:#9a9a9a;
+    --leaf:#3E8E50; --leaf-dark:#36684A; --leaf-light:#7fbf8e; --ochre:#a38b55;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ground);color:var(--text);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  main{max-width:640px;margin:0 auto;padding:56px 24px 40px}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:40px}
+  .brand svg{flex:none}
+  .brand span{font-weight:700;font-size:20px;letter-spacing:-.01em}
+  h1{font-size:clamp(32px,7vw,44px);line-height:1.12;letter-spacing:-.02em;margin:0 0 20px;font-weight:700}
+  h1 em{font-style:normal;color:var(--leaf-light)}
+  .lede{color:#d6d6d6;font-size:19px;margin:0 0 36px}
+  .soon{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:8px 16px;font-size:15px;color:var(--text);margin-bottom:48px}
+  .soon i{width:8px;height:8px;border-radius:50%;background:var(--leaf);display:block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:16px}
+  .card h2{font-size:17px;margin:0 0 8px;font-weight:600}
+  .card p{margin:0;color:#cfcfcf}
+  .keys{display:flex;gap:8px;margin:14px 0 14px;flex-wrap:wrap}
+  .keys b{font-weight:600;font-size:13px;border-radius:8px;padding:6px 12px;background:#262626;color:var(--text)}
+  .keys b.again{background:#5a2a2a}
+  .keys b.good{background:var(--leaf-dark)}
+  .keys b.easy{background:var(--leaf)}
+  .contact{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+  .contact h2{font-size:17px;margin:0 0 8px;font-weight:600}
+  .contact p{margin:0 0 6px;color:#cfcfcf}
+  a{color:var(--leaf-light);text-decoration:none;border-bottom:1px solid rgba(127,191,142,.35)}
+  a:hover{border-bottom-color:var(--leaf-light)}
+  footer{max-width:640px;margin:0 auto;padding:0 24px 48px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="14" fill="#1a1b1a"/>
+      <path d="M16 46C16 28 28 16 48 16c0 20-12 32-30 32" fill="#3E8E50"/>
+      <path d="M18 46L40 24" stroke="#1a1b1a" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <span>Language Leaf</span>
+  </div>
+
+  <h1>Vocabulary flashcards that come back <em>at the right time.</em></h1>
+  <p class="lede">Language Leaf is a simple flashcard app for learning words in a new language. It's the daily index-card habit, with the timing worked out for you.</p>
+
+  <div class="soon"><i></i>Coming soon to iPhone and Android</div>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <p>See a word, try to recall it, then turn the card and say how well you knew it.</p>
+    <div class="keys" aria-hidden="true"><b class="again">Again</b><b>Hard</b><b class="good">Good</b><b class="easy">Easy</b></div>
+    <p>Words you know well come back less often; words you miss, sooner.</p>
+  </section>
+
+  <section class="card">
+    <h2>Made with classrooms in mind</h2>
+    <p>Starter word sets to begin with, your own cards for whatever your class is studying, and spoken pronunciation for each word. Spanish, French, German and Italian to start, with more languages on the way.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Teachers, we'd love to hear from you</h2>
+    <p>How do your students learn vocabulary today? What would make a flashcard app worth using in your class?</p>
+    <p><a href="mailto:hello@languageleaf.app">hello@languageleaf.app</a></p>
+  </section>
+</main>
+<footer>© 2026 Language Leaf</footer>
+</body>
+</html>
